@@ -11,9 +11,13 @@ engine, and shows the best move: an arrow on a small board, and the move in ches
   <img src="docs/kibitzer-settings.png" alt="Kibitzer with its settings open" width="318">
 </p>
 
-> **Fair play.** Using an engine in live games against other people breaks the rules of chess.com,
-> lichess and every other chess site. They detect it from the moves themselves and close accounts.
-> Use Kibitzer against the computer, on puzzles, for practice, and to analyse positions.
+> [!WARNING]
+> **Do not use Kibitzer in matches against other people. You can get banned.**
+> Chess.com, lichess and every other chess site forbid engine help in live games. They detect it
+> from the moves themselves and close accounts.
+>
+> Kibitzer is a learning tool. It gives you a suggestion so you can see where you are making
+> mistakes. Use it against the computer, on puzzles, and to go over your own games afterwards.
 
 ## What it does
 
