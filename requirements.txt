@@ -1,0 +1,6 @@
+chess>=1.11
+mss>=10.0
+numpy>=1.26
+opencv-python>=4.8
+pillow>=10.0
+pynput>=1.8
